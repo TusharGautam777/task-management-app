@@ -40,7 +40,7 @@ export default function Dashboard() {
 
           <div className="relative flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div>
-              <p className="text-sm font-medium text-brand-600 dark:text-brand-400">{getGreeting()}, Priya</p>
+              <p className="text-sm font-medium text-brand-600 dark:text-brand-400">{getGreeting()}, Tushar</p>
               <h1 className="font-display mt-1 text-2xl font-extrabold tracking-tight text-slate-800 sm:text-3xl dark:text-white">
                 You have {stats.pending} {stats.pending === 1 ? "task" : "tasks"} on your plate today
               </h1>
